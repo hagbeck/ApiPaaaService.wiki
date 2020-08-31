@@ -25,10 +25,12 @@ new_patron
 * `postalcode` = Postleitzahl
 * `street` = Straße
 * `phone` = Telefonnummer
+* `addresssupplement`= Adresszusatz
 * `city2` = Stadt der Zweitadresse
 * `postalcode2` = Postleitzahl der Zweitadresse
 * `street2` = Straße der Zweitadresse
 * `phone2` = Telefonnummer der Zweitadresse
+* `addresssupplement2`= Adresszusatz der Zweitadresse
 * `externalid` = Matrikelnummer oder Personalnummer
 * `faculty` = Fakultät
 * `expires` = Gültigkeit des Kontos
@@ -91,11 +93,13 @@ write_patron
 * `postalcode` = Postleitzahl
 * `street` = Straße
 * `phone` = Telefonnummer
+* `addresssupplement`= Adresszusatz
 * `country2` = Länderkürzel der Zweitadresse
 * `city2` = Stadt der Zweitadresse
 * `postalcode2` = Postleitzahl der Zweitadresse
 * `street2` = Straße der Zweitadresse
 * `phone2` = Telefonnummer der Zweitadresse
+* `addresssupplement2`= Adresszusatz der Zweitadresse
 * `externalid` = Matrikelnummer oder Personalnummer
 * `faculty` = Fakultät
 * `expires` = Gültigkeit des Kontos
